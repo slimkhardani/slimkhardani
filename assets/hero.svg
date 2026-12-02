@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 328" role="img" aria-label="Slim Khardani, full-stack engineer in Sousse, Tunisia">
+<style>
+ .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+ .s{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+ .beat{stroke-dasharray:140 1000;animation:run 4s linear infinite}
+ .dot{animation:blink 2s ease-in-out infinite}
+ @keyframes run{from{stroke-dashoffset:1140}to{stroke-dashoffset:0}}
+ @keyframes blink{50%{opacity:.25}}
+ @media (prefers-reduced-motion:reduce){.beat,.dot{animation:none}.beat{stroke-dasharray:none}}
+</style>
+<rect width="900" height="328" rx="14" fill="#0b1117"/>
+<rect x=".5" y=".5" width="899" height="327" rx="14" fill="none" stroke="#263241"/>
+<circle class="dot" cx="38" cy="34" r="5" fill="#3ddc97"/>
+<text class="m" x="52" y="39" font-size="13" fill="#8b9bb0">system: slim.khardani · region: Sousse, TN</text>
+<text class="s" x="34" y="100" font-size="44" font-weight="700" fill="#f2f6fa">Slim Khardani</text>
+<text class="s" x="36" y="132" font-size="18" fill="#b6c4d4">Full-stack engineer. I ship it, then I measure it.</text>
+<path d="M36 178H300l14-8 14 8h30l10 14 16-52 16 60 12-22h40l18-10 18 10H864" fill="none" stroke="#1d3a32" stroke-width="2"/>
+<path class="beat" pathLength="1000" d="M36 178H300l14-8 14 8h30l10 14 16-52 16 60 12-22h40l18-10 18 10H864" fill="none" stroke="#3ddc97" stroke-width="2.5" stroke-linejoin="round"/>
+<g class="m" font-size="13">
+ <rect x="36" y="218" width="407" height="38" rx="8" fill="#121b25"/><text x="50" y="242" fill="#f2f6fa">pulsewatch</text><text x="429" y="242" text-anchor="end" fill="#3ddc97">● live</text>
+ <rect x="457" y="218" width="407" height="38" rx="8" fill="#121b25"/><text x="471" y="242" fill="#f2f6fa">brimind-exchange</text><text x="850" y="242" text-anchor="end" fill="#6cb6ff">● shipped</text>
+ <rect x="36" y="266" width="407" height="38" rx="8" fill="#121b25"/><text x="50" y="290" fill="#f2f6fa">pet-community-platform</text><text x="429" y="290" text-anchor="end" fill="#6cb6ff">● shipped</text>
+ <rect x="457" y="266" width="407" height="38" rx="8" fill="#121b25"/><text x="471" y="290" fill="#f2f6fa">hashgov</text><text x="850" y="290" text-anchor="end" fill="#6cb6ff">● shipped</text>
+</g>
+</svg>
