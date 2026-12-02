@@ -59,7 +59,7 @@ Workflows that automate 8 recurring tasks, from issue summaries to CV-to-job mat
 
 | When | Where | What |
 |---|---|---|
-| Sept 2026 – now | **Brimind** | Full-stack / backend intern, built BRIMIND Exchange |
+| Sept 2026 – Nov 2026 | **Brimind** | Full-stack / backend intern, built BRIMIND Exchange |
 | July – Aug 2026 | **Mediwave** | Summer internship, built the Pet Community Platform |
 | Feb – May 2025 | **SOTUPUB** | Final-year internship, built HashGov |
 | 2021 – now | **GMI** | Part-time IT technician |
